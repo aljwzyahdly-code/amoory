@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نموذج تسجيل احترافي</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #6a11cb, #2575fc);
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        form {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            width: 500px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #2575fc;
+            margin-bottom: 25px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td {
+            padding: 10px 5px;
+            vertical-align: top;
+        }
+
+        td:first-child {
+            width: 25%;
+            font-weight: bold;
+            color: #444;
+            text-align: right;
+            padding-right: 15px;
+        }
+
+        td:last-child {
+            width: 75%;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            outline: none;
+            transition: border 0.3s, box-shadow 0.3s;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="password"]:focus,
+        textarea:focus,
+        select:focus {
+            border-color: #2575fc;
+            box-shadow: 0 0 5px rgba(37,117,252,0.5);
+        }
+
+        input[type="submit"] {
+            background-color: #2575fc;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #6a11cb;
+        }
+
+        textarea {
+            resize: none;
+        }
+    </style>
+</head>
+<body>
+
+    <form action="#" method="post">
+        <h2>نموذج التسجيل</h2>
+        <table>
+            <tr>
+                <td>الاسم:</td>
+                <td><input type="text" name="name" placeholder="ادخل اسمك"></td>
+            </tr>
+            <tr>
+                <td>البريد الإلكتروني:</td>
+                <td><input type="email" name="email" placeholder="example@mail.com"></td>
+            </tr>
+            <tr>
+                <td>كلمة المرور:</td>
+                <td><input type="password" name="password" placeholder="ادخل كلمة المرور"></td>
+            </tr>
+            <tr>
+                <td>الجنس:</td>
+                <td>
+                    <select name="gender">
+                        <option value="">اختر الجنس</option>
+                        <option value="male">ذكر</option>
+                        <option value="female">أنثى</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>ملاحظات:</td>
+                <td><textarea name="notes" rows="4" placeholder="اكتب ملاحظاتك هنا"></textarea></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><input type="submit" value="إرسال"></td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>
